@@ -19,6 +19,7 @@ The main Dock's server, or your host's computer, stores:
 - your password and recovery code, only as hashes, never the originals
 - messages, files, voice messages, polls, reactions and other things you post
 - your friends list, settings, private notes and reports you send
+- on the main Dock, your Shop points and the items you unlocked
 
 **Who can read it:** other people only get what they're allowed to see. JustMoosy runs the main server and could read what's stored on it, and a private Dock's host could read what's on their computer. The exception is the text of messages in direct chats where you turned on encryption.
 
