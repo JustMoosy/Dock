@@ -42,6 +42,7 @@ If the host of a private Dock shares a code for their home network or their own 
 
 - **Hosting:** the main Dock runs on a server rented from a hosting company.
 - **GitHub:** the version downloaded from GitHub checks GitHub for updates, so GitHub sees your IP address. See [GitHub's privacy statement](https://docs.github.com/privacy).
+- **GIPHY:** GIFs load straight from GIPHY, so GIPHY sees your IP address when a GIF appears, and what you type when you search for one. You can turn off automatic GIFs in **Settings, Privacy**. See [GIPHY's privacy policy](https://support.giphy.com/hc/en-us/articles/360032872931).
 - **Cloudflare:** if the host of a private Dock turns on the internet link, connections pass through Cloudflare. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 - **Microsoft:** the Microsoft Store version is installed and updated by Microsoft. See [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement).
 
