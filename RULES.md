@@ -4,7 +4,8 @@ These rules apply everywhere in Dock and Dock Chat. The person who hosts a Dock,
 
 - Don't bully, threaten or harass anyone.
 - No hate speech or attacks on people for who they are.
-- Never share sexual content involving minors, or private images of anyone without their permission.
+- No nudity or sexual content. Never share anything sexual involving minors, or private images of anyone without their permission.
+- No graphic, real-world violence or gore.
 - Don't post anything illegal, or that encourages people to hurt themselves or others.
 - No spam, scams, malware or pretending to be someone else.
 - Only share things you have the right to share.
