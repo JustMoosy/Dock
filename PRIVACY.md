@@ -66,7 +66,7 @@ You can delete your own messages. **On the main Dock,** you can delete your acco
 
 **On a private Dock,** ask the host to delete your account. Deleted items can stay in their backup file for a while.
 
-An uploaded file can stay on the server after its message is deleted. Deleting your account on the main Dock removes your files.
+An uploaded file can stay on the server after its message is deleted. On the main Dock, you can delete files yourself in **Settings, Your files**. Deleting your account on the main Dock removes your files.
 
 ## Children
 
