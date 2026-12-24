@@ -1,3 +1,1 @@
-*.exe binary
-*.dock binary
-*.png binary
+*.ps1 text eol=lf
