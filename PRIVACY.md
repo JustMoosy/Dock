@@ -30,7 +30,11 @@ Only people you share a server or chat with, or who are your friends, can see wh
 
 ## Games you play
 
-On Windows, Dock can show what game you're playing. It checks the names of running programs against the games installed on your PC, and that check happens only on your PC. Dock sends just the game's name and when you started it, and only the people who can see you're online can see it. It isn't kept after you close the game or Dock. You can hide a game or turn this off in **Settings, Games**.
+On Windows, Dock can show what game you're playing. It checks the names of running programs against the games installed on your PC, and that check happens only on your PC. Dock sends just the game's name and when you started it. It isn't kept after you close the game or Dock. Your list of games stays on your PC.
+
+Your friends can see it. In **Settings, Activity privacy**, you choose whether people in your servers can too, or turn it off. In **Settings, Registered games**, you can hide single games.
+
+You can also choose to let friends know when you come online, change your status message or start sharing your screen. These are off unless you turn them on.
 
 ## Calls, cameras and screen sharing
 
