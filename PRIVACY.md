@@ -36,6 +36,12 @@ Your friends can see it. In **Settings, Activity privacy**, you choose whether p
 
 You can also choose to let friends know when you come online, change your status message or start sharing your screen. These are off unless you turn them on.
 
+## Connections and Spotify
+
+Accounts you add in **Settings, Connections** show on your profile. Switch one off and only you can see it. If you log in with a site, that happens in your browser on the site's own page. Dock never sees your password. It keeps only your public name or ID there, and doesn't keep the access the site gives it.
+
+If you switch on **Display Spotify as your status**, Dock reads the song and artist from the Spotify app's window on your PC and shows them to the same people who can see your games. It's off until you turn it on, and songs aren't kept.
+
 ## Calls, cameras and screen sharing
 
 Dock uses your microphone, camera and screen only when you turn them on. Sound and video pass through the main server, or through the host's computer on a private Dock, to the other people in the call. Dock doesn't record them.
