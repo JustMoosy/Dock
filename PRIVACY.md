@@ -4,44 +4,54 @@ Last updated: December 24, 2026
 
 This policy covers Dock and Dock Chat for Windows, made by JustMoosy.
 
-**In short:** Dock has no central server, ads or tracking. Your account and messages are kept on the computer of whoever hosts the Dock you join. The maker of Dock doesn't receive them.
+**In short:** Dock has no ads or tracking, and your information isn't sold. On the main Dock, your account and messages are kept on a server run by JustMoosy. On a private Dock, they're kept on the computer of whoever hosts it.
 
-## What is stored, and where
+## Which one am I using?
 
-**On the host's computer.** One person hosts each Dock, and everyone else connects to it. The host's computer stores:
+- **The main Dock:** Dock version 2.0.0 and newer signs you up here. You don't need a join code.
+- **A private Dock:** you joined with a join code from a friend, or you host your own. The Microsoft Store version, Dock Chat 1.3.1, only uses private Docks.
+
+## What is stored
+
+The main Dock's server, or your host's computer, stores:
 
 - your username, display name, picture and anything you add to your profile
-- your password, only as a salted hash, never the password itself
+- your password and recovery code, only as hashes, never the originals
 - messages, files, voice messages, polls, reactions and other things you post
 - your friends list, settings, private notes and reports you send
 
-The host can read what's stored on their computer. The exception is the text of messages in direct chats where you turned on encryption. Only join a Dock run by someone you trust.
+**Who can read it:** other people only get what they're allowed to see. JustMoosy runs the main server and could read what's stored on it, and a private Dock's host could read what's on their computer. The exception is the text of messages in direct chats where you turned on encryption.
 
-**On your computer.** Dock keeps your settings, your login and any encryption keys. On Windows, your saved login is protected by your Windows account.
+**On your computer,** Dock keeps your settings, your login and any encryption keys. On Windows, your saved login is protected by your Windows account.
+
+## Who can see you on the main Dock
+
+Only people you share a server or chat with, or who are your friends, can see whether you're online. They can see your profile too, and so can someone with a friend request open between you. Anyone who knows your exact username can find your profile to send a friend request. If you join a public server, people browsing it can see how many members it has.
 
 ## Calls, cameras and screen sharing
 
-Dock uses your microphone, camera and screen only when you turn them on. Sound and video pass through the host's computer to the other people in the call. Dock doesn't record them.
+Dock uses your microphone, camera and screen only when you turn them on. Sound and video pass through the main server, or through the host's computer on a private Dock, to the other people in the call. Dock doesn't record them.
 
 ## Your IP address
 
-People in a Dock are never shown each other's IP address. The host's computer sees the address of anyone who connects to it directly, and uses it to limit repeated failed logins. Dock doesn't save it to its database.
+People in Dock are never shown each other's IP address. The server you connect to sees yours, and uses it to limit spam and repeated failed logins. Dock doesn't save it in its database. If someone is banned from the main Dock, a scrambled version of their address is kept to stop new accounts from it for 30 days.
 
-If the host shares a code for their home network or their own address, the code contains that address.
+If the host of a private Dock shares a code for their home network or their own address, the code contains that address.
 
 ## Other services
 
-- **Cloudflare:** if the host turns on the internet link, connections pass through Cloudflare. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
-- **GitHub:** the version downloaded from GitHub checks GitHub for updates, so GitHub sees your IP address. If you turn on the internet link, it also downloads Cloudflare's connection tool from GitHub. See [GitHub's privacy statement](https://docs.github.com/privacy).
+- **Hosting:** the main Dock runs on a server rented from a hosting company.
+- **GitHub:** the version downloaded from GitHub checks GitHub for updates, so GitHub sees your IP address. See [GitHub's privacy statement](https://docs.github.com/privacy).
+- **Cloudflare:** if the host of a private Dock turns on the internet link, connections pass through Cloudflare. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 - **Microsoft:** the Microsoft Store version is installed and updated by Microsoft. See [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement).
-
-Dock doesn't sell your information or share it with advertisers.
 
 ## Deleting your information
 
-You can delete your own messages. To have your account or other information deleted, ask the host of that Dock. Deleted items can stay in the host's backup file for a while, and uploaded files can stay on the host's computer after their message is deleted. Uninstalling Dock doesn't delete what's stored on someone else's computer.
+You can delete your own messages. **On the main Dock,** you can delete your account in **Settings, Account**. That removes your profile, messages, files and friends. Servers you own go to another member, or are deleted if nobody else is in them. Backups are kept for about a week, so deleted information can stay in them until then.
 
-If you host, everything is in Dock's data folder on your computer, and you can delete it at any time.
+**On a private Dock,** ask the host to delete your account. Deleted items can stay in their backup file for a while.
+
+An uploaded file can stay on the server after its message is deleted. Deleting your account on the main Dock removes your files.
 
 ## Children
 

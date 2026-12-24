@@ -7,7 +7,10 @@
 Works on 64-bit Windows 10 and 11.
 
 1. Download and run `Dock-Setup.exe`. Windows may warn about an unknown publisher because the app isn't signed.
-2. To join a friend, choose **Join a friend's Dock** and paste the join code they sent you. To set up your own, choose **Start my own Dock**.
+2. Sign up with a username and password, and save the recovery code it shows you.
+3. Make a server, join one with an invite code, or add a friend by username.
+
+Dock's main server is always on, so nobody has to host.
 
 ## Updates
 
