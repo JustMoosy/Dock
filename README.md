@@ -14,3 +14,7 @@ Works on 64-bit Windows 10 and 11.
 Dock checks for updates when it opens. When there's a new version, a green arrow appears. Click it to update. You don't need to download anything again.
 
 `Dock-Update.dock` is the file Dock uses to update itself. You don't need to open it.
+
+## Rules and privacy
+
+Read the [community rules](RULES.md) and [privacy policy](PRIVACY.md).
