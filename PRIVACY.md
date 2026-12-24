@@ -28,6 +28,10 @@ The main Dock's server, or your host's computer, stores:
 
 Only people you share a server or chat with, or who are your friends, can see whether you're online. They can see your profile too, and so can someone with a friend request open between you. Anyone who knows your exact username can find your profile to send a friend request. If you join a public server, people browsing it can see how many members it has.
 
+## Games you play
+
+On Windows, Dock can show what game you're playing. It checks the names of running programs against the games installed on your PC, and that check happens only on your PC. Dock sends just the game's name and when you started it, and only the people who can see you're online can see it. It isn't kept after you close the game or Dock. You can hide a game or turn this off in **Settings, Games**.
+
 ## Calls, cameras and screen sharing
 
 Dock uses your microphone, camera and screen only when you turn them on. Sound and video pass through the main server, or through the host's computer on a private Dock, to the other people in the call. Dock doesn't record them.
