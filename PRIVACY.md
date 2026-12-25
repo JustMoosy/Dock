@@ -65,7 +65,7 @@ Dock uses your microphone, camera and screen only when you turn them on. Sound a
 
 Anyone with an account can make a bot at getdockchat.com. A bot in your server gets the messages, reactions and member names in every channel it can open, and the person who made it can see and keep them. Only people who manage a server can add one, and its profile shows who made it. Bots can't join one-to-one or group chats. What a bot's maker does with what it sees isn't covered by this policy.
 
-The website uses one cookie, to keep you logged in on the bot page for up to 14 days. It has no other cookies and no tracking.
+The website uses one cookie, to keep you logged in on the bot page for up to 14 days. It has no other cookies and no tracking. If you use **Build with AI** there, your idea and code are kept only in your browser and aren't sent to Dock. If you paste them into an AI service, that service's own privacy policy applies.
 
 ## Your IP address
 
