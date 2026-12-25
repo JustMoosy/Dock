@@ -3,3 +3,4 @@
 *.png binary
 *.ps1 text eol=lf
 *.zip binary
+*.bdic binary
