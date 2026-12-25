@@ -53,6 +53,10 @@ Your friends can see it. In **Settings, Activity privacy**, you choose whether p
 
 You can also choose to let friends know when you come online, change your status message or start sharing your screen. These are off unless you turn them on.
 
+## Pictures of games and songs
+
+Your profile can show a picture of the game you're playing. Your PC takes it from Steam's files or the game itself, or downloads the poster from Steam. If you show your Spotify song, your PC looks up the album cover on Deezer, so Deezer gets the song's name and your IP address. You can turn covers off in **Settings, Connections**. The picture goes through Dock's server, which keeps it only in memory, so people looking at your profile never contact Steam or Deezer.
+
 ## Streamer mode
 
 On Windows, Dock can turn on streamer mode when a streaming program like OBS opens. It checks the names of running programs for this, only on your PC, and sends nothing. You can turn it off in **Settings, Streamer mode**.
