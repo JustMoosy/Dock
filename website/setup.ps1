@@ -54,6 +54,8 @@ function Install-DockWebsite {
   $tmp = Join-Path ([IO.Path]::GetTempPath()) ('dockweb-' + [guid]::NewGuid().ToString('N')); New-Item -ItemType Directory $tmp | Out-Null
   try {
     Say 'Downloading the website...'
+    # GitHub can hand out a copy that is a few minutes old, so ask for the exact newest version
+    try { $sha = [string](Invoke-RestMethod 'https://api.github.com/repos/JustMoosy/Dock/commits/main' -TimeoutSec 15).sha; if ($sha -match '^[0-9a-f]{40}$') { $repo = "https://raw.githubusercontent.com/JustMoosy/Dock/$sha/website" } } catch { }
     Invoke-WebRequest "$repo/site.zip" -OutFile "$tmp/site.zip" -UseBasicParsing
     Expand-Archive "$tmp/site.zip" "$tmp/site"
     if (-not (Test-Path "$tmp/site/index.html")) { throw 'The website download is incomplete.' }
@@ -151,6 +153,8 @@ $($names[0]) {
 		Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://raw.githubusercontent.com; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
 		-Server
 	}
+	@pages not path /fonts/* /img/*
+	header @pages Cache-Control "no-cache"
 	header /fonts/* Cache-Control "public, max-age=2592000"
 	header /img/* Cache-Control "public, max-age=86400"
 	file_server
