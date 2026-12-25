@@ -51,6 +51,10 @@ Your friends can see it. In **Settings, Activity privacy**, you choose whether p
 
 You can also choose to let friends know when you come online, change your status message or start sharing your screen. These are off unless you turn them on.
 
+## Streamer mode
+
+On Windows, Dock can turn on streamer mode when a streaming program like OBS opens. It checks the names of running programs for this, only on your PC, and sends nothing. You can turn it off in **Settings, Streamer mode**.
+
 ## Showing when you're live
 
 This is off until you add a channel in **Settings, Streamer mode**. While Dock is open, your PC then checks every minute or two whether your own Twitch, Kick or YouTube channel is live, so those sites see your IP address. While you're live, people who can see your profile also see where you're streaming, the stream's title and when it started. It isn't kept after you end.
