@@ -18,10 +18,22 @@ The main Dock's server, or your host's computer, stores:
 - your username, display name, picture and anything you add to your profile
 - your password and recovery code, only as hashes, never the originals
 - messages, files, voice messages, polls, reactions and other things you post
-- your friends list, settings, private notes and reports you send
+- your friends list, settings, private notes (locked) and reports you send
 - on the main Dock, your Shop points, the items you unlocked, and gifts you got, with who sent them and their note until you open them
 
-**Who can read it:** other people only get what they're allowed to see. JustMoosy runs the main server and could read what's stored on it, and a private Dock's host could read what's on their computer. The exception is the text of messages in direct chats where you turned on encryption.
+**Who can read it:** other people only get what they're allowed to see. JustMoosy runs the main server, and a private Dock's host runs theirs. They could read what's stored there, except for what is locked.
+
+**What is locked:** from Dock 2.6.0, your app locks these before sending them, and the server never gets the key:
+
+- one-to-one and group chats: messages, files, voice messages and poll questions
+- your private notes, saved messages and reminders
+- calls, cameras and screen shares, when everyone in the call has Dock 2.6.0 or newer. The call says whether it's locked
+
+A chat locks by itself once everyone in it has Dock 2.6.0 or newer. Messages you sent before that are locked the next time you open the chat. Files you sent before that stay as they were, and you can delete them in **Settings, Your files**. Older copies of messages can stay in backups for about a week.
+
+**What isn't locked:** anything in servers, including channels, forums, tickets and files sent there. In locked chats the server still sees who is in the chat, when messages are sent and how big they are, reactions, votes, pins, game moves and group names. If someone in a chat reports a message, a copy is sent with the report. The locking was made for Dock and hasn't been checked by outside experts.
+
+**Your message code:** you need it to open locked chats on a new PC. It's in **Settings, Account**. Nobody can get it back for you, so save it.
 
 **On your computer,** Dock keeps your settings, your login and any encryption keys. On Windows, your saved login is protected by your Windows account.
 
@@ -45,7 +57,7 @@ If you switch on **Display Spotify as your status**, Dock reads the song and art
 
 ## Calls, cameras and screen sharing
 
-Dock uses your microphone, camera and screen only when you turn them on. Sound and video pass through the main server, or through the host's computer on a private Dock, to the other people in the call. Dock doesn't record them.
+Dock uses your microphone, camera and screen only when you turn them on. Sound and video pass through the main server, or through the host's computer on a private Dock, to the other people in the call. Dock doesn't record them. When a call is locked, the server passes it on but can't listen or watch.
 
 ## Your IP address
 
