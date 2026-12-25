@@ -157,7 +157,21 @@ $($names[0]) {
 	header @pages Cache-Control "no-cache"
 	header /fonts/* Cache-Control "public, max-age=2592000"
 	header /img/* Cache-Control "public, max-age=86400"
-	file_server
+	# webhook links: passed on to the Dock server on this same machine
+	@hooks path_regexp ^/api/(v[0-9]+/)?webhooks/
+	handle @hooks {
+		request_body {
+			max_size 1MB
+		}
+		reverse_proxy https://127.0.0.1:8443 {
+			transport http {
+				tls_insecure_skip_verify
+			}
+		}
+	}
+	handle {
+		file_server
+	}
 	handle_errors {
 		rewrite * /404.html
 		file_server
