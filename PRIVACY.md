@@ -21,6 +21,7 @@ The main Dock's server, or your host's computer, stores:
 - your friends list, settings, private notes (locked) and reports you send
 - on the main Dock, webhooks made for a server: their name, picture, private link and who made them. What they post is kept like other server messages
 - on the main Dock, bots you make: their name, picture, description, tags and answers, and their token only as a hash
+- on the main Dock, the server tag you choose to wear. Anyone who can see your profile sees it, even if they aren't in that server, but not the server's name
 - on the main Dock, your badge progress: hours playing games, in calls and sharing your screen, how many messages you've sent and how many different games you've played. Game names aren't kept for this, only scrambled codes used to count different games. Other people see your badges but not these numbers, and you can hide each badge
 - on the main Dock, your Shop points, the items you unlocked, and gifts you got, with who sent them and their note until you open them
 
