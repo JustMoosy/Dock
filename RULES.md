@@ -9,6 +9,7 @@ These rules apply everywhere in Dock and Dock Chat. The owner of each server, an
 - Don't post anything illegal, or that encourages people to hurt themselves or others.
 - No spam, scams, malware or pretending to be someone else.
 - Only share things you have the right to share.
+- Bots follow the same rules as people, and whoever made a bot is responsible for it. Bots can't collect people's messages or details for anything the server didn't agree to.
 - You must be 13 or older.
 
 ## Reporting
