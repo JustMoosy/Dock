@@ -51,6 +51,10 @@ Your friends can see it. In **Settings, Activity privacy**, you choose whether p
 
 You can also choose to let friends know when you come online, change your status message or start sharing your screen. These are off unless you turn them on.
 
+## Showing when you're live
+
+This is off until you add a channel in **Settings, Streamer mode**. While Dock is open, your PC then checks every minute or two whether your own Twitch, Kick or YouTube channel is live, so those sites see your IP address. While you're live, people who can see your profile also see where you're streaming, the stream's title and when it started. It isn't kept after you end.
+
 ## Connections and Spotify
 
 Accounts you add in **Settings, Connections** show on your profile. Switch one off and only you can see it. If you log in with a site, that happens in your browser on the site's own page. Dock never sees your password. It keeps only your public name or ID there, and doesn't keep the access the site gives it.
