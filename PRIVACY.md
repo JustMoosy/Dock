@@ -21,6 +21,7 @@ The main Dock's server, or your host's computer, stores:
 - your friends list, settings, private notes (locked) and reports you send
 - on the main Dock, webhooks made for a server: their name, picture, private link and who made them. What they post is kept like other server messages
 - on the main Dock, bots you make: their name, picture, description, tags and answers, and their token only as a hash
+- on the main Dock, your badge progress: hours playing games, in calls and sharing your screen, how many messages you've sent and how many different games you've played. Game names aren't kept for this, only scrambled codes used to count different games. Other people see your badges but not these numbers, and you can hide each badge
 - on the main Dock, your Shop points, the items you unlocked, and gifts you got, with who sent them and their note until you open them
 
 **Who can read it:** other people only get what they're allowed to see. JustMoosy runs the main server, and a private Dock's host runs theirs. They could read what's stored there, except for what is locked.
@@ -45,7 +46,7 @@ Only people you share a server or chat with, or who are your friends, can see wh
 
 ## Games you play
 
-On Windows, Dock can show what game you're playing. It checks the names of running programs against the games installed on your PC, and that check happens only on your PC. Dock sends just the game's name and when you started it. It isn't kept after you close the game or Dock. Your list of games stays on your PC.
+On Windows, Dock can show what game you're playing. It checks the names of running programs against the games installed on your PC, and that check happens only on your PC. Dock sends just the game's name and when you started it. The name isn't kept after you close the game or Dock. The time counts toward your badges. Your list of games stays on your PC.
 
 Your friends can see it. In **Settings, Activity privacy**, you choose whether people in your servers can too, or turn it off. In **Settings, Registered games**, you can hide single games.
 
