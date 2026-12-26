@@ -75,6 +75,8 @@ If you switch on **Display Spotify as your status**, Dock reads the song and art
 
 Dock uses your microphone, camera and screen only when you turn them on. Sound and video pass through the main server, or through the host's computer on a private Dock, to the other people in the call. Dock doesn't record them. When a call is locked, the server passes it on but can't listen or watch.
 
+Calls in private and group chats can only be joined, or even seen, by the people in that chat. While a call is going, the server knows which of those people are in it, because it has to connect them. After the call, the person who called leaves one line in the chat, such as how long it lasted. That line is locked like any other message in a locked chat.
+
 ## Bots and the website
 
 Anyone with an account can make a bot at getdockchat.com. A bot in your server gets the messages, reactions and member names in every channel it can open, and the person who made it can see and keep them. Only people who manage a server can add one, and its profile shows who made it. Bots can't join one-to-one or group chats. What a bot's maker does with what it sees isn't covered by this policy.
