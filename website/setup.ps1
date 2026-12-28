@@ -150,10 +150,17 @@ $($names[0]) {
 		X-Content-Type-Options nosniff
 		X-Frame-Options DENY
 		Referrer-Policy strict-origin-when-cross-origin
-		Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://raw.githubusercontent.com; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
 		-Server
 	}
-	@pages not path /fonts/* /img/*
+	@site not path /app /app/*
+	header @site Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://raw.githubusercontent.com; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+	# the web version of Dock
+	@app path /app /app/*
+	header @app Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://*.giphy.com; media-src 'self' data: blob: mediastream:; connect-src 'self' data: blob: wss://$($names[0]) https://api.giphy.com https://raw.githubusercontent.com; worker-src 'self'; manifest-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+	header @app Cross-Origin-Resource-Policy same-origin
+	header /app/manifest.webmanifest Content-Type application/manifest+json
+	redir /app /app/ permanent
+	@pages not path /fonts/* /img/* /app/fonts/* /app/_blob/*
 	header @pages Cache-Control "no-cache"
 	header /fonts/* Cache-Control "public, max-age=2592000"
 	header /img/* Cache-Control "public, max-age=86400"
@@ -163,6 +170,24 @@ $($names[0]) {
 		request_body {
 			max_size 1MB
 		}
+		reverse_proxy https://127.0.0.1:8443 {
+			transport http {
+				tls_insecure_skip_verify
+			}
+		}
+	}
+	@live path /app/ws /app/up
+	handle @live {
+		uri strip_prefix /app
+		reverse_proxy https://127.0.0.1:8443 {
+			transport http {
+				tls_insecure_skip_verify
+			}
+		}
+	}
+	@blob path_regexp blob ^/app/_blob/([0-9a-f]{32})
+	handle @blob {
+		rewrite * /f/{re.blob.1}?
 		reverse_proxy https://127.0.0.1:8443 {
 			transport http {
 				tls_insecure_skip_verify

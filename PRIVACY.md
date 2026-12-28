@@ -81,7 +81,13 @@ Calls in private and group chats can only be joined, or even seen, by the people
 
 Anyone with an account can make a bot at getdockchat.com. A bot in your server gets the messages, reactions and member names in every channel it can open, and the person who made it can see and keep them. Only people who manage a server can add one, and its profile shows who made it. Bots can't join one-to-one or group chats. What a bot's maker does with what it sees isn't covered by this policy.
 
-The website uses one cookie, to keep you logged in on the bot page for up to 14 days. It has no other cookies and no tracking. If you use **Build with AI** there, your idea and code are kept only in your browser and aren't sent to Dock. If you paste them into an AI service, that service's own privacy policy applies.
+The website uses one cookie, to keep you logged in on the bot page for up to 14 days. The web version of Dock uses one more, described below. There is no tracking. If you use **Build with AI** there, your idea and code are kept only in your browser and aren't sent to Dock. If you paste them into an AI service, that service's own privacy policy applies.
+
+## The web version
+
+You can also use Dock in a browser at getdockchat.com/app. It connects to the same server and follows the same rules. Your browser keeps your login, your settings and the keys that open your private messages on your device, and a cookie lets it show you pictures and files. **Log out and clear** removes the keys, settings and login.
+
+Private messages and calls are locked in your browser the same way as in the Windows app. One thing is different: a browser loads the page fresh from Dock's website each time, so you're trusting that the website sends the real Dock. The Windows app checks the maker's signature on every update instead. For your most private chats, use the Windows app.
 
 ## Your IP address
 
