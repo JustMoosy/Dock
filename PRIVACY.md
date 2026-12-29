@@ -85,7 +85,7 @@ The website uses one cookie, to keep you logged in on the bot page for up to 14 
 
 ## Servers you join
 
-People who help run a server can see its activity log, which lists changes such as bans, role changes and deleted messages, with who made them and when. It doesn't include what a deleted message said. Extra invites keep who made them and how often they were used. A server template copies channels, roles, rules and settings, never messages or members.
+People who help run a server can see its activity log, which lists changes such as bans, role changes and deleted messages, with who made them and when. It doesn't include what a deleted message said. To stop spam raids, they can also see when people joined in the last day and how old those accounts are. Extra invites keep who made them and how often they were used. A server template copies channels, roles, rules and settings, never messages or members.
 
 ## Link previews
 
