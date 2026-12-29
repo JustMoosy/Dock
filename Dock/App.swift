@@ -54,7 +54,7 @@ final class DockScreen: UIViewController, WKNavigationDelegate, WKUIDelegate, WK
         c.userContentController.addUserScript(WKUserScript(source: bridge, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         c.userContentController.addScriptMessageHandler(self, contentWorld: .page, name: "dock")
         web = WKWebView(frame: view.bounds, configuration: c)
-        web.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        web.translatesAutoresizingMaskIntoConstraints = false
         web.navigationDelegate = self
         web.uiDelegate = self
         web.isOpaque = false
@@ -63,6 +63,8 @@ final class DockScreen: UIViewController, WKNavigationDelegate, WKUIDelegate, WK
         web.scrollView.bounces = false
         web.scrollView.contentInsetAdjustmentBehavior = .never
         view.addSubview(web)
+        // below the clock and camera, and down to the bottom edge
+        NSLayoutConstraint.activate([web.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor), web.leadingAnchor.constraint(equalTo: view.leadingAnchor), web.trailingAnchor.constraint(equalTo: view.trailingAnchor), web.bottomAnchor.constraint(equalTo: view.bottomAnchor)])
 
         let title = UILabel(); title.text = "Can't reach Dock"; title.font = .preferredFont(forTextStyle: .title2); title.textColor = .white
         let text = UILabel(); text.text = "Check your internet, then try again."; text.font = .preferredFont(forTextStyle: .body); text.textColor = .white; text.numberOfLines = 0; text.textAlignment = .center
