@@ -12,6 +12,8 @@ On a phone, a Mac or any other computer, [open Dock in your browser](https://get
 2. Sign up with a username and password, and save the recovery code it shows you.
 3. Make a server, join one with an invite code, or add a friend by username.
 
+If Windows blocks the download, don't turn your antivirus off. [Use Dock in your browser](https://getdockchat.com/app/) instead. It's the same account.
+
 Dock's main server is always on, so nobody has to host.
 
 ## Updates
