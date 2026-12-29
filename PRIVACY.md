@@ -81,11 +81,11 @@ Calls in private and group chats can only be joined, or even seen, by the people
 
 Anyone with an account can make a bot at getdockchat.com. A bot in your server gets the messages, reactions and member names in every channel it can open, and the person who made it can see and keep them. Only people who manage a server can add one, and its profile shows who made it. Bots can't join one-to-one or group chats. What a bot's maker does with what it sees isn't covered by this policy.
 
-The website uses one cookie, to keep you logged in on the bot page for up to 14 days. The web version of Dock uses one more, described below. There is no tracking. If you use **Build with AI** there, your idea and code are kept only in your browser and aren't sent to Dock. If you paste them into an AI service, that service's own privacy policy applies.
+The website uses one cookie, to keep you logged in on the bot and template pages for up to 14 days. The web version of Dock uses one more, described below. There is no tracking. If you use **Build with AI** there, your idea and code are kept only in your browser and aren't sent to Dock. If you paste them into an AI service, that service's own privacy policy applies.
 
 ## Servers you join
 
-People who help run a server can see its activity log, which lists changes such as bans, role changes and deleted messages, with who made them and when. It doesn't include what a deleted message said. To stop spam raids, they can also see when people joined in the last day and how old those accounts are. Extra invites keep who made them and how often they were used. A server template copies channels, roles, rules and settings, never messages or members.
+People who help run a server can see its activity log, which lists changes such as bans, role changes and deleted messages, with who made them and when. It doesn't include what a deleted message said. To stop spam raids, they can also see when people joined in the last day and how old those accounts are. Extra invites keep who made them and how often they were used. A server template copies channels, roles, rules and settings, never messages or members. If you post one on Dock's website, anyone can see its title, description, channel names and topics, and roles, along with your username. You can remove it there at any time, and it's removed when you delete your account.
 
 ## Two-step login
 

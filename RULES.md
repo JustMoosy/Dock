@@ -14,7 +14,7 @@ These rules apply everywhere in Dock and Dock Chat. The owner of each server, an
 
 ## Reporting
 
-Right-click a message, or open someone's profile, and press **Report**. On the main Dock, reports go to Dock's owner, who can delete the message, delete the server or ban the person. On a private Dock, they go to the person who hosts it.
+Right-click a message, or open someone's profile, and press **Report**. Templates on the website have a **Report** link at the bottom of their page. On the main Dock, reports go to Dock's owner, who can delete the message, delete the server or ban the person. On a private Dock, they go to the person who hosts it.
 
 You can also **Block** someone from their profile, which hides their messages.
 
