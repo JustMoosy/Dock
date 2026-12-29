@@ -91,6 +91,10 @@ People who help run a server can see its activity log, which lists changes such 
 
 If you turn on two-step login, Dock's server keeps the key it shares with your authenticator app, so it can check your codes. Backup codes are stored only in scrambled form. Your authenticator app doesn't tell Dock anything about you or your phone. If you're locked out, Dock's owner can turn two-step login off for you, and Dock tells you when that happens.
 
+## Server boosts
+
+If you boost a server, its members can see that you did, how many boosts you gave and since when. Only you can see where your other boosts are.
+
 ## Your devices
 
 So you can see where you're logged in, Dock's server keeps a short name for each login, like "Chrome on Android", with when it started and when it was last used. It doesn't keep an IP address or place with it. The entry is deleted when that device is logged out.
