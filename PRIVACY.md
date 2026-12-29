@@ -83,6 +83,10 @@ Anyone with an account can make a bot at getdockchat.com. A bot in your server g
 
 The website uses one cookie, to keep you logged in on the bot page for up to 14 days. The web version of Dock uses one more, described below. There is no tracking. If you use **Build with AI** there, your idea and code are kept only in your browser and aren't sent to Dock. If you paste them into an AI service, that service's own privacy policy applies.
 
+## Turbo and supporting Dock
+
+You can support Dock on a separate site, such as Patreon. You pay there, not in Dock, and that site's own privacy policy applies. Dock never sees your card or bank details. If you get Turbo, Dock's server keeps the date it started, when it ends if it has an end date, and the look you picked. Your profile shows that you have Turbo and since when.
+
 ## The web version
 
 You can also use Dock in a browser at getdockchat.com/app. It connects to the same server and follows the same rules. Your browser keeps your login, your settings and the keys that open your private messages on your device, and a cookie lets it show you pictures and files. **Log out and clear** removes the keys, settings and login.
