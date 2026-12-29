@@ -1,0 +1,38 @@
+name: Build Dock.ipa
+on:
+  push: {branches: [ios]}
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  ipa:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        shell: bash
+        run: |
+          mkdir -p out; exec > >(tee out/build.log) 2>&1; set -eo pipefail
+          sw_vers; xcodebuild -version
+          brew install xcodegen
+          xcodegen generate
+          xcodebuild -project Dock.xcodeproj -scheme Dock -configuration Release -sdk iphoneos -destination generic/platform=iOS -derivedDataPath dd CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= build | tail -60
+          rm -rf Payload; mkdir Payload; cp -R dd/Build/Products/Release-iphoneos/Dock.app Payload/
+          zip -qry out/Dock.ipa Payload; ls -la out Payload/Dock.app; plutil -p Payload/Dock.app/Info.plist
+      - name: Try it on a simulated iPhone
+        shell: bash
+        continue-on-error: true
+        run: |
+          exec > >(tee out/sim.log) 2>&1; set -eo pipefail
+          xcodebuild -project Dock.xcodeproj -scheme Dock -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath ds CODE_SIGNING_ALLOWED=NO build | tail -5
+          xcrun simctl list devices available | grep iPhone | tail -8
+          id=$(xcrun simctl list devices available | grep iPhone | tail -1 | grep -oE '[0-9A-F-]{36}'); xcrun simctl boot $id; xcrun simctl bootstatus $id -b | tail -2
+          xcrun simctl install $id ds/Build/Products/Release-iphonesimulator/Dock.app; xcrun simctl launch $id com.getdockchat.dock; sleep 25; xcrun simctl io $id screenshot out/shot1.png; sleep 20; xcrun simctl io $id screenshot out/shot2.png
+          xcrun simctl spawn $id launchctl list | grep -i getdock || echo "NOT RUNNING"
+          xcrun simctl terminate $id com.getdockchat.dock; sleep 3; xcrun simctl io $id screenshot out/home.png
+      - name: Hand it back
+        if: always()
+        shell: bash
+        run: |
+          cd out; git init -q -b ios-build; git config user.name Claude; git config user.email noreply@anthropic.com; git add -A; git commit -qm "Built from ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ios-build

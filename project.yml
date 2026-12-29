@@ -1,0 +1,24 @@
+name: Dock
+options: {bundleIdPrefix: com.getdockchat, deploymentTarget: {iOS: "16.0"}}
+settings: {base: {MARKETING_VERSION: "1.0.0", CURRENT_PROJECT_VERSION: "1", SWIFT_VERSION: "5.0", TARGETED_DEVICE_FAMILY: "1,2", ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon}}
+targets:
+  Dock:
+    type: application
+    platform: iOS
+    sources: [Dock]
+    settings: {base: {PRODUCT_BUNDLE_IDENTIFIER: com.getdockchat.dock}}
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Dock
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {UIColorName: Launch}
+        UIBackgroundModes: [audio]
+        WKAppBoundDomains: [getdockchat.com]
+        NSCameraUsageDescription: Dock uses the camera when you turn it on in a call or take a picture to send.
+        NSMicrophoneUsageDescription: Dock uses the microphone in calls and for voice messages.
+        NSPhotoLibraryAddUsageDescription: Dock saves pictures to your photos when you ask it to.
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
