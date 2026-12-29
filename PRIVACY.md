@@ -87,6 +87,10 @@ The website uses one cookie, to keep you logged in on the bot page for up to 14 
 
 People who help run a server can see its activity log, which lists changes such as bans, role changes and deleted messages, with who made them and when. It doesn't include what a deleted message said. To stop spam raids, they can also see when people joined in the last day and how old those accounts are. Extra invites keep who made them and how often they were used. A server template copies channels, roles, rules and settings, never messages or members.
 
+## Two-step login
+
+If you turn on two-step login, Dock's server keeps the key it shares with your authenticator app, so it can check your codes. Backup codes are stored only in scrambled form. Your authenticator app doesn't tell Dock anything about you or your phone. If you're locked out, Dock's owner can turn two-step login off for you, and Dock tells you when that happens.
+
 ## Link previews
 
 When a link is posted in a server channel, Dock's server opens that page to get its title, description and picture, and sends them to the people reading. The website sees Dock's server, not you. Previews stay in the server's memory for a while and aren't saved to disk. Links that look like logins or password resets aren't opened. In private chats this is off, because Dock's server would have to be told the link. You can turn it on for yourself, or turn all previews off, in **Settings, Privacy**.
