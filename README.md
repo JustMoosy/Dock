@@ -20,6 +20,10 @@ Dock checks for updates when it opens. When there's a new version, a green arrow
 
 `Dock-Update.dock` is the file Dock uses to update itself. You don't need to open it.
 
+## Support Dock
+
+Dock is free. You can help pay for its server by joining [Turbo on Patreon](https://www.patreon.com/c/dockchat/membership).
+
 ## Rules and privacy
 
 Read the [community rules](RULES.md) and [privacy policy](PRIVACY.md).
