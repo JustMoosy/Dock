@@ -160,6 +160,11 @@ $($names[0]) {
 	header @app Cross-Origin-Resource-Policy same-origin
 	header /app/manifest.webmanifest Content-Type application/manifest+json
 	redir /app /app/ permanent
+	# pages go without .html. Old links still work
+	@home vars_regexp home {uri} ^/index\.html(\?.*)?$
+	redir @home /{re.home.1} permanent
+	@html vars_regexp html {uri} ^/([a-z0-9-]+)\.html(\?.*)?$
+	redir @html /{re.html.1}{re.html.2} permanent
 	@pages not path /fonts/* /img/* /app/fonts/* /app/_blob/*
 	header @pages Cache-Control "no-cache"
 	header /fonts/* Cache-Control "public, max-age=2592000"
@@ -195,6 +200,7 @@ $($names[0]) {
 		}
 	}
 	handle {
+		try_files {path} {path}.html
 		file_server
 	}
 	handle_errors {
