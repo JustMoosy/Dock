@@ -55,7 +55,7 @@ You can also choose to let friends know when you come online, change your status
 
 ## Pictures of games and songs
 
-Your profile can show a picture of the game you're playing. Your PC takes it from Steam's files or the game itself, or downloads the poster from Steam. If you show your Spotify song, your PC looks up the album cover on Deezer, so Deezer gets the song's name and your IP address. You can turn covers off in **Settings, Connections**. The picture goes through Dock's server, which keeps it only in memory, so people looking at your profile never contact Steam or Deezer.
+Your profile can show a picture of the game you're playing. Your PC takes it from Steam's files or the game itself, or downloads the poster from Steam. If you show your Spotify song, your PC looks up the album cover on Deezer, so Deezer gets the song's name and your IP address. You can turn covers off in **Settings, Connections**. The picture goes through Dock's server, which keeps it only in memory, so people looking at your profile never contact Steam or Deezer. If you add games to your profile's Board in Dock for Windows, what you type in the game search goes to Steam, which also gets your IP address. The pictures on your Board are saved on Dock's server until you remove the game.
 
 ## Streamer mode
 
