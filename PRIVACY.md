@@ -45,6 +45,10 @@ A chat locks by itself once everyone in it has Dock 2.6.0 or newer. Messages you
 
 Only people you share a server or chat with, or who are your friends, can see whether you're online. They can see your profile too, and so can someone with a friend request open between you. Anyone who knows your exact username can find your profile to send a friend request. If you join a public server, people browsing it can see how many members it has.
 
+## Invite links
+
+Anyone who has a server's invite link can see the server's name, picture, description, when it was made, how many members it has and how many are online. They can't see who the members are. To show the card for an invite link in a chat, your app asks Dock's server about the invite code in it, even in a private chat.
+
 ## Games you play
 
 On Windows, Dock can show what game you're playing. It checks the names of running programs against the games installed on your PC, and that check happens only on your PC. Dock sends just the game's name and when you started it. The name isn't kept after you close the game or Dock. The time counts toward your badges. Your list of games stays on your PC.

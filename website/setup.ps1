@@ -203,6 +203,12 @@ $($names[0]) {
 			}
 		}
 	}
+	# invite links: getdockchat.com/i/CODE
+	@inv path_regexp ^/i/[A-Za-z0-9_-]{4,24}/?$
+	handle @inv {
+		rewrite * /invite.html
+		file_server
+	}
 	handle {
 		try_files {path} {path}.html
 		file_server
