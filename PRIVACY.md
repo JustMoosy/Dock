@@ -24,6 +24,7 @@ The main Dock's server, or your host's computer, stores:
 - on the main Dock, the server tag you choose to wear. Anyone who can see your profile sees it, even if they aren't in that server, but not the server's name
 - on the main Dock, your badge progress: hours playing games, in calls and sharing your screen, how many messages you've sent and how many different games you've played. Game names aren't kept for this, only scrambled codes used to count different games. Other people see your badges but not these numbers, and you can hide each badge
 - on the main Dock, your Shop points, the items you unlocked, and gifts you got, with who sent them and their note until you open them
+- on the main Dock, your join sound, if you pick your own: up to 5 seconds of sound and its name. It isn't locked like private chats, and anyone who can see your profile can hear it. It's deleted when you switch back to another sound or delete your account
 
 **Who can read it:** other people only get what they're allowed to see. JustMoosy runs the main server, and a private Dock's host runs theirs. They could read what's stored there, except for what is locked.
 
