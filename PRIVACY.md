@@ -26,6 +26,7 @@ The main Dock's server, or your host's computer, stores:
 - on the main Dock, your Shop points, the items you unlocked, and gifts you got, with who sent them and their note until you open them
 - on the main Dock, your join sound, if you pick your own: up to 5 seconds of sound and its name. It isn't locked like private chats, and anyone who can see your profile can hear it. It's deleted when you switch back to another sound or delete your account
 - tickets you open in a server: your answers, the messages in the ticket, and your rating if you leave one. They aren't locked like private chats. That server's staff can read them, also after the ticket is closed, and so can anyone they add to it. A server can also keep a short summary of closed tickets in a private staff channel
+- the name and picture of a group chat. Only the people in the group see them, but they aren't locked like the messages in it
 
 **Who can read it:** other people only get what they're allowed to see. JustMoosy runs the main server, and a private Dock's host runs theirs. They could read what's stored there, except for what is locked.
 
