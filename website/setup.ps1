@@ -71,7 +71,7 @@ function Install-DockWebsite {
     # 4. install
     Say 'Installing...'
     $old = Get-Service $svc -ErrorAction SilentlyContinue
-    if ($old -and $old.Status -ne 'Stopped') { Stop-Service $svc -Force; $old.WaitForStatus('Stopped', '00:00:30') }
+    if ($old) { Stop-DockSite $svc $exe }
     New-Item -ItemType Directory -Force $app, $data | Out-Null
     if ($need) { Copy-Item "$tmp/caddy/caddy.exe" $exe -Force; Set-Content (Join-Path $app 'caddy-version.txt') $ver }
     if (Test-Path $site) { Remove-Item $site -Recurse -Force }
@@ -90,10 +90,10 @@ function Install-DockWebsite {
     & sc.exe config $svc obj= 'NT AUTHORITY\LocalService' | Out-Null
     if ($LASTEXITCODE) { throw 'Could not set up the website service.' }
     & sc.exe failure $svc reset= 86400 actions= restart/5000/restart/30000/restart/60000 | Out-Null
-    Start-Service $svc
+    Start-DockSite $svc $exe
   } catch {
     Stop-Here "$($_.Exception.Message)"
-    if ((Get-Service $svc -ErrorAction SilentlyContinue).Status -eq 'Stopped') { Start-Service $svc -ErrorAction SilentlyContinue }
+    if ((Get-Service $svc -ErrorAction SilentlyContinue).Status -eq 'Stopped') { try { Start-DockSite $svc $exe } catch { } }
     return
   } finally { Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue }
 
@@ -107,6 +107,32 @@ function Install-DockWebsite {
   Stop-Here "The website is installed, but the internet cannot reach it yet.`n  In your VPS company's panel, open the firewall for ports 80 and 443 (Goodleaf calls it 'Web Services').`n  Then run this again. If it still stops here, send a screenshot of this window."
   $log = Join-Path $data 'caddy.log'
   if (Test-Path $log) { Get-Content $log -Tail 200 | Where-Object { $_ -match '"level":"error"' } | Select-Object -Last 2 | ForEach-Object { try { $j = $_ | ConvertFrom-Json; Say ("Detail: " + $j.msg + ' ' + $j.error) } catch { } } }
+}
+
+# Caddy sometimes starts so fast that Windows misses its "I'm ready" and shows the service as starting forever, while the
+# website works fine. So these two go by what the program really does, not by what Windows says about the service.
+function Test-DockSite([string]$exe) {
+  foreach ($c in @(Get-NetTCPConnection -State Listen -LocalPort 443 -ErrorAction SilentlyContinue)) { $p = Get-Process -Id $c.OwningProcess -ErrorAction SilentlyContinue; if ($p -and $p.Path -eq $exe) { return $true } }
+  $false
+}
+
+function Start-DockSite([string]$svc, [string]$exe, [int]$sec = 60) {
+  Set-Service $svc -StartupType Automatic
+  & sc.exe start $svc | Out-Null
+  $end = (Get-Date).AddSeconds($sec)
+  while ((Get-Date) -lt $end) { if (Test-DockSite $exe) { return }; Start-Sleep -Milliseconds 700 }
+  throw "The website program didn't start. Run the command again. If it stops here again, send a screenshot of this window."
+}
+
+function Stop-DockSite([string]$svc, [string]$exe) {
+  $isOff = { (Get-Service $svc).Status -eq 'Stopped' -and -not @(Get-Process 'caddy' -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $exe }).Count }
+  $waitOff = { param($n) $end = (Get-Date).AddSeconds($n); while (-not (& $isOff) -and (Get-Date) -lt $end) { Start-Sleep -Milliseconds 500 }; & $isOff }
+  if (& $isOff) { return }
+  if ((Get-Service $svc).Status -eq 'Running') { & sc.exe stop $svc | Out-Null; if (& $waitOff 30) { return } }
+  # Windows won't stop a service it thinks is still starting. Switched off first, so Windows doesn't bring it back by itself
+  Set-Service $svc -StartupType Disabled
+  Get-Process 'caddy' -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $exe } | Stop-Process -Force -ErrorAction SilentlyContinue
+  if (-not (& $waitOff 30)) { Set-Service $svc -StartupType Automatic; throw "The old website program didn't stop. Restart the VPS, then run the command again." }
 }
 
 function Get-CleanDomain([string]$d) {
