@@ -15,7 +15,7 @@ This policy covers Dock and Dock Chat for Windows, made by JustMoosy.
 
 The main Dock's server, or your host's computer, stores:
 
-- your username, display name, picture and anything you add to your profile
+- your username and the number behind it (on the main Dock), display name, picture and anything you add to your profile
 - your password and recovery code, only as hashes, never the originals
 - messages, files, voice messages, polls, reactions and other things you post
 - your friends list, settings, private notes (locked) and reports you send
