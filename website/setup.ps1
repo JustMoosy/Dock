@@ -148,12 +148,16 @@ $($names[0]) {
 	header {
 		Strict-Transport-Security "max-age=2592000"
 		X-Content-Type-Options nosniff
-		X-Frame-Options DENY
 		Referrer-Policy strict-origin-when-cross-origin
 		-Server
 	}
-	@site not path /app /app/*
+	@framed not path /pay
+	header @framed X-Frame-Options DENY
+	@site not path /app /app/* /pay
 	header @site Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://raw.githubusercontent.com; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+	# the card form inside the Dock app. Only the app may show it
+	header /pay Content-Security-Policy "default-src 'none'; script-src 'self' https://js.stripe.com https://*.js.stripe.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.stripe.com; connect-src 'self' https://api.stripe.com https://*.stripe.com; frame-src https://js.stripe.com https://*.js.stripe.com https://hooks.stripe.com; frame-ancestors dock:; base-uri 'none'; form-action 'none'"
+	header /fonts/* Access-Control-Allow-Origin *
 	# the web version of Dock
 	@app path /app /app/*
 	header @app Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://*.giphy.com; media-src 'self' data: blob: mediastream:; connect-src 'self' data: blob: wss://$($names[0]) https://api.giphy.com https://raw.githubusercontent.com; worker-src 'self'; manifest-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
