@@ -199,6 +199,7 @@ $($names[0]) {
 	header @pages Cache-Control "no-cache"
 	header /fonts/* Cache-Control "public, max-age=2592000"
 	header /img/* Cache-Control "public, max-age=86400"
+	header /img/*.mp4 Content-Type video/mp4
 	# webhook links, bots and the bot page: passed on to the Dock server on this same machine
 	@hooks path_regexp ^/api/((v[0-9]+/)?webhooks|dev|bot)/
 	handle @hooks {
