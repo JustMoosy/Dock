@@ -60,6 +60,8 @@ Your friends can see it. In **Settings, Activity privacy**, you choose whether p
 
 In private chats and groups, the others can see when you've read their messages. For that, Dock's server keeps how far you've read in each chat, as a time, and never what was said. People can also see when you're typing, and a small phone when your phone is the only place you're online. You can turn off each of these, and friend requests, in **Settings, Privacy**. Turning read receipts off removes the times that were kept.
 
+When you send a picture or sticker, or upload one for a server or your profile, your own device checks whether it looks explicit and adds a label if it does. The picture isn't sent anywhere for this. In a private chat the label is locked inside the message, so Dock's server can't read it. For server channels, server pictures and profile pictures, the label is stored with the picture. The websites you trust are remembered only on your device.
+
 The PIN for the screen lock stays on your device, as a scrambled hash. Dock's server never gets it.
 
 You can also choose to let friends know when you come online, change your status message or start sharing your screen. These are off unless you turn them on.
