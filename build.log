@@ -1,0 +1,165 @@
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+Xcode 26.6
+Build version 17F113
+[32m==>[0m [1mDownloading bottle manifests[0m
+✔︎ Bottle Manifest xcodegen (2.49.1)
+[32m==>[0m [1mFetching downloads for: [32mxcodegen[39m[0m
+✔︎ Bottle xcodegen (2.49.1)
+[34m==>[0m [1mPouring xcodegen--2.49.1.arm64_tahoe.bottle.tar.gz[0m
+🍺  /opt/homebrew/Cellar/xcodegen/2.49.1: 38 files, 10MB
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/Dock/Dock/Dock.xcodeproj
+2027-01-01 03:49:04.853 xcodebuild[1735:8505] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+
+Copy /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock.abi.json (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock.abi.json /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock.swiftsourceinfo (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock.swiftsourceinfo /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Dock normal (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos -F/Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos -filelist /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock.swiftmodule @/Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock-linker-args.resp -o /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Dock
+
+LinkAssetCatalog /Users/runner/work/Dock/Dock/Dock/Assets.xcassets (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    builtin-linkAssetCatalog --thinned /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app --plist-output /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/AppIcon76x76@2x~ipad.png (in target 'Dock' from project 'Dock')
+note: Emplaced /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Assets.car (in target 'Dock' from project 'Dock')
+note: Emplaced /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/AppIcon60x60@2x.png (in target 'Dock' from project 'Dock')
+
+ProcessInfoPlistFile /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Info.plist /Users/runner/work/Dock/Dock/Info.plist (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    builtin-infoPlistUtility /Users/runner/work/Dock/Dock/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/assetcatalog_generated_info.plist -requiredArchitecture arm64 -o /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Info.plist
+
+CopySwiftLibs /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Dock --scan-folder /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Frameworks --scan-folder /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/PlugIns --scan-folder /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/SystemExtensions --scan-folder /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Extensions --platform iphoneos --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.94I04D/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.94I04D/Metal.xctoolchain --module-name Dock --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.getdockchat.dock --output /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Dock --dependency-file /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock_dependency_info.dat --stringsdata-file /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock.SwiftFileList --metadata-file-list /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Dock.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Dock.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Objects-normal/arm64/Dock.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2027-01-01 03:49:45.688 appintentsmetadataprocessor[2501:11157] Starting appintentsmetadataprocessor export
+2027-01-01 03:49:45.715 appintentsmetadataprocessor[2501:11157] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+GenerateDSYMFile /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app.dSYM /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Dock (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Dock -o /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app.dSYM
+
+AppIntentsSSUTraining (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Info.plist --temp-dir-path /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/ssu --bundle-id com.getdockchat.dock --product-path /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app --extracted-metadata-path /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Metadata.appintents --metadata-file-list /Users/runner/work/Dock/Dock/dd/Build/Intermediates.noindex/Dock.build/Release-iphoneos/Dock.build/Dock.DependencyMetadataFileList --source-file /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app/Info.plist --archive-ssu-assets
+2027-01-01 03:49:45.777 appintentsnltrainingprocessor[2505:11174] Parsing options for appintentsnltrainingprocessor
+2027-01-01 03:49:45.779 appintentsnltrainingprocessor[2505:11174] Starting AppIntents SSU YAML Generation
+2027-01-01 03:49:45.784 appintentsnltrainingprocessor[2505:11174] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    builtin-RegisterExecutionPolicyException /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app
+
+Validate /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    builtin-validationUtility /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app (in target 'Dock' from project 'Dock')
+    cd /Users/runner/work/Dock/Dock
+    /usr/bin/touch -c /Users/runner/work/Dock/Dock/dd/Build/Products/Release-iphoneos/Dock.app
+
+** BUILD SUCCEEDED **
+
+out:
+total 1592
+drwxr-xr-x   4 runner  staff     128 Jan  1 03:49 .
+drwxr-xr-x  12 runner  staff     384 Jan  1 03:49 ..
+-rw-r--r--   1 runner  staff   12849 Jan  1 03:49 build.log
+-rw-r--r--   1 runner  staff  798702 Jan  1 03:49 Dock.ipa
+
+Payload/Dock.app:
+total 1928
+drwxr-xr-x  8 runner  staff     256 Jan  1 03:49 .
+drwxr-xr-x  3 runner  staff      96 Jan  1 03:49 ..
+-rw-r--r--  1 runner  staff   12655 Jan  1 03:49 AppIcon60x60@2x.png
+-rw-r--r--  1 runner  staff   18270 Jan  1 03:49 AppIcon76x76@2x~ipad.png
+-rw-r--r--  1 runner  staff  747256 Jan  1 03:49 Assets.car
+-rwxr-xr-x  1 runner  staff  192192 Jan  1 03:49 Dock
+-rw-r--r--  1 runner  staff    1684 Jan  1 03:49 Info.plist
+-rw-r--r--  1 runner  staff       8 Jan  1 03:49 PkgInfo
+{
+  "BuildMachineOSBuild" => "25G342"
+  "CFBundleDevelopmentRegion" => "en"
+  "CFBundleDisplayName" => "Dock"
+  "CFBundleExecutable" => "Dock"
+  "CFBundleIcons" => {
+    "CFBundlePrimaryIcon" => {
+      "CFBundleIconFiles" => [
+        0 => "AppIcon60x60"
+      ]
+      "CFBundleIconName" => "AppIcon"
+    }
+  }
+  "CFBundleIcons~ipad" => {
+    "CFBundlePrimaryIcon" => {
+      "CFBundleIconFiles" => [
+        0 => "AppIcon60x60"
+        1 => "AppIcon76x76"
+      ]
+      "CFBundleIconName" => "AppIcon"
+    }
+  }
+  "CFBundleIdentifier" => "com.getdockchat.dock"
+  "CFBundleInfoDictionaryVersion" => "6.0"
+  "CFBundleName" => "Dock"
+  "CFBundlePackageType" => "APPL"
+  "CFBundleShortVersionString" => "1.0.0"
+  "CFBundleSupportedPlatforms" => [
+    0 => "iPhoneOS"
+  ]
+  "CFBundleVersion" => "1"
+  "DTCompiler" => "com.apple.compilers.llvm.clang.1_0"
+  "DTPlatformBuild" => "23F81a"
+  "DTPlatformName" => "iphoneos"
+  "DTPlatformVersion" => "26.5"
+  "DTSDKBuild" => "23F81a"
+  "DTSDKName" => "iphoneos26.5"
+  "DTXcode" => "2660"
+  "DTXcodeBuild" => "17F113"
+  "LSRequiresIPhoneOS" => true
+  "MinimumOSVersion" => "16.0"
+  "NSCameraUsageDescription" => "Dock uses the camera when you turn it on in a call or take a picture to send."
+  "NSMicrophoneUsageDescription" => "Dock uses the microphone in calls and for voice messages."
+  "NSPhotoLibraryAddUsageDescription" => "Dock saves pictures to your photos when you ask it to."
+  "UIBackgroundModes" => [
+    0 => "audio"
+  ]
+  "UIDeviceFamily" => [
+    0 => 1
+    1 => 2
+  ]
+  "UILaunchScreen" => {
+    "UIColorName" => "Launch"
+  }
+  "UIRequiredDeviceCapabilities" => [
+    0 => "arm64"
+  ]
+  "UISupportedInterfaceOrientations" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationLandscapeLeft"
+    2 => "UIInterfaceOrientationLandscapeRight"
+  ]
+  "UISupportedInterfaceOrientations~ipad" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationPortraitUpsideDown"
+    2 => "UIInterfaceOrientationLandscapeLeft"
+    3 => "UIInterfaceOrientationLandscapeRight"
+  ]
+  "WKAppBoundDomains" => [
+    0 => "getdockchat.com"
+  ]
+}

@@ -1,0 +1,27 @@
+2027-01-01 03:49:48.517 xcodebuild[2522:11258] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+    cd /Users/runner/work/Dock/Dock
+    /usr/bin/touch -c /Users/runner/work/Dock/Dock/ds/Build/Products/Release-iphonesimulator/Dock.app
+
+** BUILD SUCCEEDED **
+
+    iPhone 17e (0CB5E252-4DEF-4257-B57F-E18389ADE198) (Shutdown) 
+    iPhone Air (789839E7-CB1D-4DDE-8701-96FD8F0F6E4D) (Shutdown) 
+    iPhone 17 (6A1F4BAF-CA7C-40DC-94DF-F7EC156912F4) (Shutdown) 
+    iPhone 17 Pro (8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F) (Shutdown) 
+    iPhone 17 Pro Max (5BE88E82-DDE6-4997-8300-42700B0FD914) (Shutdown) 
+    iPhone 17e (A1A70056-8531-4E08-904B-B405ED12AC34) (Shutdown) 
+    iPhone Air (6021438A-F2FE-4FAB-8823-F0743BA54C91) (Shutdown) 
+    iPhone 17 (2842ADE0-EA39-4B18-B79F-3874B9EB5ECE) (Shutdown) 
+	Finished
+
+com.getdockchat.dock: 14123
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 3A1F9D25-84B0-47F5-AF9D-B401011F80D4 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/Dock/Dock/out/shot1.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 3A1F9D25-84B0-47F5-AF9D-B401011F80D4 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/Dock/Dock/out/shot2.png
+14123	0	UIKitApplication:com.getdockchat.dock[b829][rb-legacy]
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 3A1F9D25-84B0-47F5-AF9D-B401011F80D4 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/Dock/Dock/out/home.png
