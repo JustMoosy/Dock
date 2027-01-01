@@ -58,6 +58,10 @@ On Windows, Dock can show what game you're playing. It checks the names of runni
 
 Your friends can see it. In **Settings, Activity privacy**, you choose whether people in your servers can too, or turn it off. In **Settings, Registered games**, you can hide single games.
 
+In private chats and groups, the others can see when you've read their messages. For that, Dock's server keeps how far you've read in each chat, as a time, and never what was said. People can also see when you're typing, and a small phone when your phone is the only place you're online. You can turn off each of these, and friend requests, in **Settings, Privacy**. Turning read receipts off removes the times that were kept.
+
+The PIN for the screen lock stays on your device, as a scrambled hash. Dock's server never gets it.
+
 You can also choose to let friends know when you come online, change your status message or start sharing your screen. These are off unless you turn them on.
 
 ## Pictures of games and songs
