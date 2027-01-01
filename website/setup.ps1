@@ -186,7 +186,7 @@ $($names[0]) {
 	header /fonts/* Access-Control-Allow-Origin *
 	# the web version of Dock
 	@app path /app /app/*
-	header @app Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://*.giphy.com; media-src 'self' data: blob: mediastream:; connect-src 'self' data: blob: wss://$($names[0]) https://api.giphy.com https://raw.githubusercontent.com; worker-src 'self'; manifest-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+	header @app Content-Security-Policy "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://*.giphy.com; media-src 'self' data: blob: mediastream:; connect-src 'self' data: blob: wss://$($names[0]) https://api.giphy.com https://raw.githubusercontent.com; worker-src 'self'; manifest-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
 	header @app Cross-Origin-Resource-Policy same-origin
 	header /app/manifest.webmanifest Content-Type application/manifest+json
 	redir /app /app/ permanent
