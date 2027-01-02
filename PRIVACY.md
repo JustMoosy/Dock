@@ -138,6 +138,7 @@ If the host of a private Dock shares a code for their home network or their own 
 
 - **Hosting:** the main Dock runs on a server rented from a hosting company.
 - **GitHub:** the version downloaded from GitHub checks GitHub for updates, so GitHub sees your IP address. See [GitHub's privacy statement](https://docs.github.com/privacy). Dock also downloads the word lists for spell check from GitHub. Spell check runs on your PC, and what you type isn't sent anywhere for it.
+- **Local time:** if you turn it on, your profile shows what time it is for you. Dock's server saves how many hours you are ahead or behind, never the name of your time zone. It's off until you turn it on.
 - **Noise removal:** your microphone is cleaned on your own device, and no sound is sent anywhere for it. Strong noise removal downloads one file from GitHub the first time, so GitHub sees your IP address then, the same as when Dock checks for updates.
 - **GIPHY:** GIFs load straight from GIPHY, so GIPHY sees your IP address when a GIF appears, and what you type when you search for one. You can turn off automatic GIFs in **Settings, Privacy**. See [GIPHY's privacy policy](https://support.giphy.com/hc/en-us/articles/360032872931).
 - **Microsoft:** the Microsoft Store version is installed and updated by Microsoft. See [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement).
